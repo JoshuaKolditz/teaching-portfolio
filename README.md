@@ -4,7 +4,7 @@ Joshua Kolditz, MBA, PhD (2028), Adjunct Teaching Professor of Marketing at the 
 
 The site holds his cover letter, his Evidence of Teaching Excellence, his teaching statement and his curriculum vitae, each readable on the page and as a PDF.
 
-Live at https://mymanjoshua.github.io/teaching-portfolio/
+Live at https://joshuakolditz.github.io/teaching-portfolio/
 
 - `index.html`: the whole site (one page)
 - `img/`: pictures, and each PDF page as a picture for the in-page reader
